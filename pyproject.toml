@@ -11,9 +11,6 @@ dependencies = [
     "torchvision"
 ]
 
-[tool.uv.sources]
-lejepa = { path = "../lejepa", editable = true }
-
 [project.scripts]
 coincounter-lejepa-crop = "coincounter_lejepa.crop_coins:crop_coins"
 coincounter-lejepa-train = "coincounter_lejepa.train_lejepa:train_lejepa"
