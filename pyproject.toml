@@ -1,0 +1,24 @@
+[project]
+name = "coincounter-lejepa"
+version = "0.1.0"
+description = "Coin counter using lejepa."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "lejepa",
+    "roboflow",
+    "torch",
+    "torchvision"
+]
+
+[tool.uv.sources]
+lejepa = { path = "../lejepa", editable = true }
+
+[project.scripts]
+coincounter-lejepa-crop = "coincounter_lejepa.crop_coins:crop_coins"
+coincounter-lejepa-train = "coincounter_lejepa.train_lejepa:train_lejepa"
+coincounter-lejepa = "coincounter_lejepa.main:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15"]
+build-backend = "uv_build"

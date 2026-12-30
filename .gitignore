@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.env
+.vscode
+
+coins-cropped/
+coins-data/
+
+# Virtual environments
+.venv
